@@ -125,7 +125,11 @@
         },
         "y": {
           "grid": true,
-          "label": "February-March temperature vs 1901-2000 average (°F)"
+          "label": "February-March temperature vs 1901-2000 average (°F)",
+          "domain": [
+            -7,
+            9
+          ]
         },
         "color": {
           "legend": true,

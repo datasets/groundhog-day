@@ -45,7 +45,7 @@ pkg = {
         "spec": {
             "height": 340, "marginLeft": 45,
             "x": {"tickFormat": "d", "label": None},
-            "y": {"grid": True, "label": "February-March temperature vs 1901-2000 average (°F)"},
+            "y": {"grid": True, "label": "February-March temperature vs 1901-2000 average (°F)", "domain": [-7, 9]},
             "color": {"legend": True, "range": ["#c2410c", "#111827"]},
             "marks": [
                 {"type": "ruleY", "staticData": [{"y": 0}], "y": "y", "stroke": "#9ca3af"},
