@@ -6,7 +6,7 @@ F = lambda name, type_, desc, **kw: {"name": name, "type": type_, "description":
 pkg = {
     "name": "groundhog-day",
     "title": "Groundhog Day: Punxsutawney Phil's Forecasts vs the Weather",
-    "description": "Punxsutawney Phil has been right about half the time since 1895, no better than a coin toss, and only 7 times in the 21 years since 2006. His recorded calls since 1886 (six more weeks of winter or an early spring), with the contiguous-US February-March average temperature from NOAA and whether the season matched.",
+    "description": "Punxsutawney Phil has been right about half the time since 1895, no better than a coin toss, and only 7 times in the 21 years since 2006. His calls since 1886 (six more weeks of winter or an early spring), with the contiguous-US February-March average temperature from NOAA and whether the season matched.",
     "status": "enriched",
     "version": "2026.12.0",
     "keywords": [

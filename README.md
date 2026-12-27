@@ -1,4 +1,4 @@
-Punxsutawney Phil has been right about half the time since 1895, no better than a coin toss, and only 7 times in the 21 years since 2006. In 2026 he called six more weeks of winter; February and March were the warmest in the contiguous United States in NOAA's series, which starts in 1895. This dataset has Phil's recorded calls since 1886 (ten early years have none), from Wikipedia's table of his predictions, alongside NOAA's February-March average temperature for the contiguous US and whether the season matched his call.
+Punxsutawney Phil has been right about half the time since 1895, no better than a coin toss, and only 7 times in the 21 years since 2006. In 2026 he called six more weeks of winter; February and March were the warmest in the contiguous United States in NOAA's series, which starts in 1895. This dataset has Phil's calls since 1886, from Wikipedia's table of his predictions, alongside NOAA's February-March average temperature for the contiguous US and whether the season matched his call.
 
 ## What stands out
 
@@ -14,7 +14,7 @@ Punxsutawney Phil has been right about half the time since 1895, no better than 
 
 - **Our definition of right.** A call counts as right when the contiguous-US February-March average was below the 1901-2000 average after a "winter" call, or above it after an "early spring" call. NOAA scores the calls in its own way, so its tallies can differ; Phil forecasts for no particular place.
 - **The calls come from Wikipedia's table,** which cites the Stormfax almanac and press reports; ten early years have no record.
-- **Temperatures start in 1895,** so the three calls recorded before then (1887, 1888 and 1890) have no score, and the first scored call is 1898. 1942 (a partial shadow) and 1943 (no appearance) are not scored either.
+- **Temperatures start in 1895,** so the calls of 1887, 1888 and 1890 have no score. 1942 (a partial shadow) and 1943 (no appearance) are not scored either.
 - **Near-ties count.** In 1909, 1940 and 2010 the season was only 0.02-0.03 °F above average, so those winter calls count as wrong; the tally would be at most 67 of 126 otherwise.
 
 ## Source and licence
